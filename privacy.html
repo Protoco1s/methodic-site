@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methodic privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; Methodic</a></p>
+  <h1>Privacy policy</h1>
+  <p class="meta">Effective September 19th, 2026</p>
+
+  <p>Methodic is an Android app by Nathaniel Murray ("I", "me"). This page explains what information the app handles, where it goes, and how you can remove it. The short version: your routines and history stay on your phone, and the only copy that leaves it is the backup you choose to save to your own Google Drive. I don't run a server, I don't receive your data, and I don't show ads or use analytics.</p>
+
+  <h2>What the app stores on your phone</h2>
+  <ul>
+    <li>Your routines, tasks, schedules and reminder settings.</li>
+    <li>Your completion history: which tasks you completed or skipped on which days, and how long routines took.</li>
+    <li>A permanent change log of edits and completions, so past days always show what was true then.</li>
+    <li>Your settings: name, theme, sounds, and profile picture.</li>
+  </ul>
+  <p>This lives in the app's private storage on your phone. Other apps can't read it. It stays until you uninstall Methodic or clear its data in Android settings.</p>
+
+  <h2>Google Drive backup (optional)</h2>
+  <p>If you turn on Drive backup, Methodic asks for one permission: <code>drive.file</code>, which lets the app see and change only the files it created. It can't see or open anything else in your Drive.</p>
+  <ul>
+    <li><strong>What is saved:</strong> one file named <code>methodic_backup.json</code> in your own Drive. It contains your routines, tasks, completion history, change log, name, and app settings. It does not contain your profile picture, only the location of it on your phone.</li>
+    <li><strong>Who can see it:</strong> you, through your Google account. I can't access your Drive or the file.</li>
+    <li><strong>When it is used:</strong> the file is updated when your data changes, and downloaded when you restore on a new phone.</li>
+    <li><strong>How to remove it:</strong> turn off Drive backup and sign out in Methodic's settings, then delete the file at <a href="https://drive.google.com">drive.google.com</a>. You can also remove Methodic's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2>Google Calendar (optional)</h2>
+  <p>If you connect Google Calendar, Methodic asks for read-only access (<code>calendar.readonly</code>). It reads the events from the calendars you select and shows them next to your routines. Events are kept in a cache on your phone so they load quickly. They are not uploaded anywhere, not included in your Drive backup, and never changed. To stop, disconnect Calendar in Methodic's settings, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <div class="card">
+    <p>Methodic's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+  </div>
+
+  <h2>Other services the app contacts</h2>
+  <ul>
+    <li><strong>Verse of the Day (optional).</strong> If you turn it on, the app asks YouVersion for the day's verse. Nothing about you or your routines is sent. YouVersion's own privacy policy applies to that request.</li>
+    <li><strong>Cover photo search.</strong> When you search for a cover photo while creating a routine, the words you type are sent to Unsplash to find pictures. Unsplash's own privacy policy applies.</li>
+  </ul>
+
+  <h2>Permissions the app asks for</h2>
+  <ul>
+    <li><strong>Notifications, exact alarms and full-screen alerts:</strong> to remind you at a routine's start time and to ring alarms.</li>
+    <li><strong>Run at startup:</strong> so reminders are set up again after your phone restarts.</li>
+    <li><strong>Display over other apps:</strong> only to show the small quick-task box on top of whatever app you're using. The app doesn't read what's on your screen.</li>
+    <li><strong>Vibration and internet:</strong> for alarm feedback and the services listed above.</li>
+  </ul>
+
+  <h2>What I don't do</h2>
+  <ul>
+    <li>I don't sell or share your information.</li>
+    <li>I don't show ads or use advertising IDs.</li>
+    <li>I don't collect analytics or track how you use the app.</li>
+    <li>I don't receive your data at all, apart from anything you choose to email me.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Methodic isn't directed at children under 13, and I don't knowingly collect information from them.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Uninstalling Methodic, or clearing its storage in Android settings, removes everything stored on your phone, including the change log. To remove the Drive copy, delete <code>methodic_backup.json</code> from your Drive as described above.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the new version will be posted here with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or requests: <a href="mailto:14nmurray+methodic@gmail.com">14nmurray+methodic@gmail.com</a>.</p>
+
+  <footer>
+    <a href="index.html">Home</a><a href="terms.html">Terms of service</a>
+  </footer>
+</main>
+</body>
+</html>
