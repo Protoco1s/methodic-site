@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methodic privacy policy</title>
+<title>Methodic Routines privacy policy</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
-  <p><a href="index.html">&larr; Methodic</a></p>
+  <p><a href="index.html">&larr; Methodic Routines</a></p>
   <h1>Privacy policy</h1>
-  <p class="meta">Effective September 19th, 2026</p>
+  <p class="meta">Effective December 26th, 2026</p>
 
-  <p>Methodic is an Android app by Nathaniel Murray ("I", "me"). This page explains what information the app handles, where it goes, and how you can remove it. The short version: your routines and history stay on your phone, and the only copy that leaves it is the backup you choose to save to your own Google Drive. I don't run a server, I don't receive your data, and I don't show ads or use analytics.</p>
+  <p>Methodic Routines is an Android app by Nathaniel Murray ("I", "me"). This page explains what information the app handles, where it goes, and how you can remove it. The short version: your routines and history live on your phone. Copies leave it only through backups to your own Google account or an export you make yourself. I don't run a server, I don't receive your data, and I don't show ads or use analytics.</p>
 
   <h2>What the app stores on your phone</h2>
   <ul>
@@ -21,28 +21,31 @@
     <li>A permanent change log of edits and completions, so past days always show what was true then.</li>
     <li>Your settings: name, theme, sounds, and profile picture.</li>
   </ul>
-  <p>This lives in the app's private storage on your phone. Other apps can't read it. It stays until you uninstall Methodic or clear its data in Android settings.</p>
+  <p>This lives in the app's private storage on your phone. Other apps can't read it. It stays until you uninstall Methodic Routines or clear its data in Android settings.</p>
 
   <h2>Google Drive backup (optional)</h2>
-  <p>If you turn on Drive backup, Methodic asks for one permission: <code>drive.file</code>, which lets the app see and change only the files it created. It can't see or open anything else in your Drive.</p>
+  <p>If you turn on Drive backup, Methodic Routines asks for one permission: <code>drive.file</code>, which lets the app see and change only the files it created. It can't see or open anything else in your Drive.</p>
   <ul>
-    <li><strong>What is saved:</strong> one file named <code>methodic_backup.json</code> in your own Drive. It contains your routines, tasks, completion history, change log, name, and app settings. It does not contain your profile picture, only the location of it on your phone.</li>
+    <li><strong>What is saved:</strong> a file named <code>methodic_backup.json</code> in your own Drive. It contains your routines, tasks, completion history, change log, name, app settings, profile picture, and any photos of your own that you use as routine covers.</li>
+    <li><strong>Older copies:</strong> the app also keeps dated copies of that file, named like <code>methodic_backup_2026-12-26.json</code>. It keeps the last five days, plus one a week for the four weeks before that, and deletes older ones.</li>
     <li><strong>Who can see it:</strong> you, through your Google account. I can't access your Drive or the file.</li>
-    <li><strong>When it is used:</strong> the file is updated when your data changes, and downloaded when you restore on a new phone.</li>
-    <li><strong>How to remove it:</strong> turn off Drive backup and sign out in Methodic's settings, then delete the file at <a href="https://drive.google.com">drive.google.com</a>. You can also remove Methodic's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>When it is used:</strong> the backup is updated when your data changes, and downloaded when you restore it.</li>
+    <li><strong>How to remove it:</strong> turn off Drive backup and sign out in the Methodic Routines settings, then delete every file whose name starts with <code>methodic_backup</code> at <a href="https://drive.google.com">drive.google.com</a>. You can also remove the app's access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   </ul>
 
+  <h2>Android's own backup</h2>
+  <p>If backup is turned on in your phone's settings, Android may also save the app's data to your Google account, the same way it does for other apps. That copy can include everything listed under "What the app stores on your phone". Android and Google run it, and I can't see it. You can turn it off or delete it in your phone's backup settings.</p>
+
   <h2>Google Calendar (optional)</h2>
-  <p>If you connect Google Calendar, Methodic asks for read-only access (<code>calendar.readonly</code>). It reads the events from the calendars you select and shows them next to your routines. Events are kept in a cache on your phone so they load quickly. They are not uploaded anywhere, not included in your Drive backup, and never changed. To stop, disconnect Calendar in Methodic's settings, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  <p>If you connect Google Calendar, Methodic Routines asks for read-only access (<code>calendar.readonly</code>). It reads the events from the calendars you select and shows them next to your routines. Events are kept in a cache on your phone so they load quickly. Methodic Routines doesn't upload them or include them in your Drive backup, and it never changes them. Android's own backup, described above, may include the cache. To stop, disconnect Calendar in the Methodic Routines settings, or remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
   <div class="card">
-    <p>Methodic's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>The use and transfer by Methodic Routines to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
   </div>
 
   <h2>Other services the app contacts</h2>
   <ul>
-    <li><strong>Verse of the Day (optional).</strong> If you turn it on, the app asks YouVersion for the day's verse. Nothing about you or your routines is sent. YouVersion's own privacy policy applies to that request.</li>
-    <li><strong>Cover photo search.</strong> When you search for a cover photo while creating a routine, the words you type are sent to Unsplash to find pictures. Unsplash's own privacy policy applies.</li>
+    <li><strong>Cover photo search.</strong> When you search for a cover photo while creating a routine, the words you type are sent to Unsplash to find pictures. If you pick one, the app tells Unsplash which photo was chosen and loads it from Unsplash. Like any website, Unsplash can see your internet address. Unsplash's own privacy policy applies.</li>
   </ul>
 
   <h2>Permissions the app asks for</h2>
@@ -62,16 +65,16 @@
   </ul>
 
   <h2>Children</h2>
-  <p>Methodic isn't directed at children under 13, and I don't knowingly collect information from them.</p>
+  <p>Methodic Routines isn't directed at children under 13, and I don't knowingly collect information from them.</p>
 
   <h2>Deleting your data</h2>
-  <p>Uninstalling Methodic, or clearing its storage in Android settings, removes everything stored on your phone, including the change log. To remove the Drive copy, delete <code>methodic_backup.json</code> from your Drive as described above.</p>
+  <p>Uninstalling Methodic Routines, or clearing its storage in Android settings, removes everything stored on your phone, including the change log. To remove the Drive copies, delete the <code>methodic_backup</code> files from your Drive as described above. To remove Android's copy, delete it in your phone's backup settings.</p>
 
   <h2>Changes to this policy</h2>
   <p>If this policy changes, the new version will be posted here with a new effective date.</p>
 
   <h2>Contact</h2>
-  <p>Questions or requests: <a href="mailto:14nmurray+methodic@gmail.com">14nmurray+methodic@gmail.com</a>.</p>
+  <p>Questions or requests: <a href="mailto:methodic@nateworkflowsystems.com">methodic@nateworkflowsystems.com</a>.</p>
 
   <footer>
     <a href="index.html">Home</a><a href="terms.html">Terms of service</a>
